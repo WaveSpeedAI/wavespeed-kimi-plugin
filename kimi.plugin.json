@@ -1,6 +1,6 @@
 {
   "name": "wavespeed",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Generate and edit AI media (image, video, audio, 3D) on the WaveSpeed platform: live catalog search, per-model schema, local-file upload, price quotes before running.",
   "keywords": [
     "image-generation",
